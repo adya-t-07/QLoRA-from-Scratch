@@ -9,8 +9,7 @@ Scanned the transformer recursively to substitute target modules ('q_proj' and '
 Master copy of base model weights are frozen in NF4, compressing static memory footprint by around 75%. Transformer activations are cast to FP16 while custom adapter parameters use FP32 to prevent gradient underflow during backpropagation updates. 
 
 ## Performance Report
-| Metric | Initial Value (Quantized Base) | Final Value (After QLoRA Tuning) | Improvement |
-**Eval Loss**: 3.6961 to **3.6131** (successful convergence)
-**Perplexity**: 40.29 to **37.08** (lower confusion)
-**Trainable Params**: **0.47%** global reduction, **97.9%** reduction in target modules
+**Eval Loss**: 3.6961 to **3.6131** (successful convergence)  
+**Perplexity**: 40.29 to **37.08** (lower confusion)  
+**Trainable Params**: **0.47%** global reduction, **97.9%** reduction in target modules  
 
